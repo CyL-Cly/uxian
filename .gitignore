@@ -13,6 +13,7 @@ __pycache__/
 *.keystore
 *.pem
 *.key
+signature/*.txt
 *.db
 *.db-*
 *.sqlite*
