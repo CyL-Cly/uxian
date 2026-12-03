@@ -2,7 +2,7 @@
 
 1. 更新 release.json 与 RELEASE_NOTES.md，运行契约回归。
 2. 确认 README 的宿主版本与验证边界准确，不提交私钥、抓包、设备截图或个人数据。
-3. GitHub Secrets：RELEASE_KEYSTORE（Base64 JKS）、SIGNING_PASSWORD、MODULE_REPO_TOKEN（仅需对个人模块分发仓库的 contents:write）。工作流不把秘密写入 Git。
+3. 本 fork 的 GitHub Secrets：RELEASE_KEYSTORE（Base64 JKS）与 SIGNING_PASSWORD。`release.json` 的 `module_repository` 设为 `CyL-Cly/uxian` 时只发布到 fork 自身，不再推送到上游维护者的分发仓库；改为其他仓库时才需要 `MODULE_REPO_TOKEN`。工作流不把秘密写入 Git。
 4. push main 触发构建；push v2026.11.06 类标签触发发布，源码与个人模块仓库使用同一 APK 字节及 SHA256SUMS。
 
 主仓库：https://github.com/TanCan1998/uxian
